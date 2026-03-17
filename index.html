@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Portfolio Denis</title>
+    <link rel="stylesheet" href="relazionetecnica.css" />
+  </head>
+  <body>
+    <!-- Barra di navigazione -->
+    <header>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#curriculum">Curriculum</a></li>
+          <li><a href="#contatti">Contatti</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Sezione Home -->
+    <section id="home" class="section-home">
+      <div class="container">
+        <img class="avatar" src="avatar.png.jpg" alt="Denis" />
+        <br />
+        <h1>Ciao, sono Denis </h1>
+        <p>Professione: Studente ITS</p>
+        <p>Interessi: calcio, musica, pallavolo, basket</p>
+        <p>
+          In ambito informatico, ho imparato ad usare Word, Excel, PowerPoint,
+          così come linguaggi di programmazione quali HTML, CSS, JavaScript,
+          oltre all'approfondimento di User Experience Design, Networking,
+          Docker e Containers.
+
+        </p>
+        <p>
+          Per il futuro mi aspetto di diventare programmatore aziendale, 
+          lavorando in ufficio.
+        </p>
+      </div>
+    </section>
+
+    <!-- Sezione Curriculum -->
+    <section id="curriculum" class="section-curriculum">
+      <div class="container">
+        <h2>Curriculum</h2>
+        <div class="esperienza-lavorativa">
+          <h3>Esperienza Lavorativa</h3>
+          <p>Portierato</p>
+          <p>Burger King</p>
+          <!-- Card per il logo di Burger King -->
+          <div class="burger-king-card">
+            <img
+              class="burger-king-logo"
+              src="Burger-King-Logo-1969-1994.png"
+              alt="Logo Burger King"
+            />
+          </div>
+        </div>
+
+        <div class="istruzione">
+          <h3>Istruzione</h3>
+          <p>
+            Istituto Tecnico del Settore Economico per il Turismo presso
+            G.Marchesini (Sacile) dal 2018 al 2023
+          </p>
+          <p>ITS Academy Alto Adriatico Pordenone (ottobre 2024 - ora)</p>
+        </div>
+
+        <div class="competenze">
+          <h3>Competenze</h3>
+          <p>Word, Excel, PowerPoint</p>
+          <p>HTML, CSS, JavaScript</p>
+          <p>User Experience Design</p>
+          <p>Networking, Docker, Containers</p>
+        </div>
+
+        <div class="attestati">
+          <h3>Attestati/Certificazioni</h3>
+          <p>
+            Questo attestato certifica la comprensione e la conoscenza delle
+            normative relative alla protezione dei dati personali, con
+            particolare riferimento al GDPR (Regolamento Generale sulla
+            Protezione dei Dati). Il corso copre le pratiche migliori per
+            garantire la privacy, la sicurezza e la gestione sicura delle
+            informazioni sensibili, sia a livello aziendale che individuale.
+          </p>
+          <!-- Link per scaricare il CV -->
+          <a href="CV_FROT_14_Mascherin_Denis.pdf" download>Scarica CV</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sezione Contatti -->
+    <section id="contatti" class="section-contatti">
+      <h2>Contatti</h2>
+      <div class="form-container">
+        <form action="submit_form.php" method="POST">
+          <label for="nome">Nome:</label>
+          <input type="text" id="nome" name="nome" />
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" />
+          <label for="telefono">Telefono:</label>
+          <input type="text" id="telefono" name="telefono" />
+          <label for="messaggio">Messaggio:</label>
+          <textarea id="messaggio" name="messaggio"></textarea>
+          <br />
+          <input type="submit" value="Invia" />
+        </form>
+      </div>
+      <div class="contact-info">
+        <p><strong>Email:</strong> denismascherin.24@stud.itsaltoadriatico.it</p>
+        <p><strong>Telefono:</strong> 3807441497</p>
+        <p>
+          <strong>Instagram:</strong>
+          <a href="https://www.instagram.com/denis" target="_blank">Link al profilo Instagram</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-content">
+        <p>© 2025 Denis Mascherin. Tutti i diritti riservati.</p>
+      </div>
+    </footer>
+  </body>
+</html>

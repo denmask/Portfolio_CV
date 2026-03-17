@@ -1,0 +1,240 @@
+/* Stile di base */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #90c2fc;
+    color: #ffffff; /* Grigio scuro per il testo principale */
+}
+
+/* Barra di navigazione */
+header nav {
+    background-color: #333; /* Blu scuro */
+    color: rgb(255, 107, 62);
+    padding: 10px 0;
+    text-align: center;
+}
+
+header nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+header nav ul li {
+    display: inline;
+    margin-right: 20px;
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Sezione Home */
+.section-home {
+    background-color: #5c66fa; /* Blu per lo sfondo */
+    color: #ffffff; /* Grigio scuro per il testo */
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Avatar immagine e titolo */
+.avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-right: 20px;
+}
+
+h1 {
+    font-size: 36px;
+    color: #003366;
+}
+
+h2 {
+    font-size: 28px;
+    color: #003366;
+}
+
+h3 {
+    font-size: 22px;
+    color: #003366;
+}
+
+/* Sezione Curriculum */
+.section-curriculum {
+    padding: 50px 20px;
+    background-color: #2a62fd;
+}
+
+/* Titoli centrati per sezione Curriculum */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #333;
+    text-align: center; /* Centra il testo */
+}
+
+/* Paragrafi centrati per Curriculum */
+p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+    text-align: center; /* Centra i paragrafi */
+}
+
+/* Card per il logo di Burger King */
+.burger-king-card {
+    width: 200px; /* Larghezza della card */
+    height: 200px; /* Altezza della card */
+    background-color: #ffb74d; /* Arancione più chiaro e morbido */
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Ombra leggera per l'effetto 3D */
+    margin: 20px auto; /* Centrato orizzontalmente */
+    display: flex;
+    justify-content: center; /* Centrato orizzontalmente l'immagine */
+    align-items: center; /* Centrato verticalmente l'immagine */
+    overflow: hidden;
+}
+
+.burger-king-logo {
+    width: 80%; /* L'immagine occupa l'80% della larghezza della card */
+    height: auto;
+    object-fit: contain; /* Mantiene le proporzioni dell'immagine */
+}
+
+/* Sezione Contatti */
+.section-contatti {
+    background-color: #7db9f6; /* Blu più chiaro per lo sfondo */
+    padding: 40px 20px;
+    text-align: center;
+}
+
+h2 {
+    color: #003366; /* Blu scuro per il titolo */
+}
+
+form {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+/* Campi di input e textarea centrati e ridotti */
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 60%; /* Ridotto ulteriormente la larghezza */
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #f5f5f5; /* Colore di sfondo originale */
+    font-size: 14px; /* Ridotto la dimensione del testo */
+    display: block; /* Centra i campi orizzontalmente */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Altezza ridotta per il campo Messaggio */
+textarea {
+    height: 90px; /* Altezza ridotta per il campo Messaggio */
+}
+
+/* Pulsante di invio */
+input[type="submit"] {
+    background-color: #ff6600; /* Arancione per il pulsante */
+    color: rgb(209, 232, 252);
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+input[type="submit"]:hover {
+    background-color: #e65c00; /* Colore più scuro per hover */
+}
+
+/* Link e informazioni di contatto */
+.contact-info a {
+    color: #003366; /* Blu per il link */
+    text-decoration: none;
+}
+
+.contact-info a:hover {
+    color: #ff6600; /* Arancione per il hover */
+}
+
+/* Footer */
+footer {
+    background-color: #333; /* Blu scuro per il footer */
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+}
+
+footer .footer-content p {
+    margin: 0;
+}
+
+/* Responsività */
+@media (max-width: 768px) {
+    .container {
+        width: 90%;
+    }
+
+    .form-container { 
+        width: 100%;
+    }
+
+    /* Card adattata per dispositivi mobili */
+    .burger-king-card {
+        width: 150px; /* Ridotto su dispositivi più piccoli */
+        height: 150px;
+    }
+
+    .section-home h1 {
+        font-size: 28px;
+    }
+
+    .section-home p {
+        font-size: 16px;
+    }
+
+    .contact-info p {
+        font-size: 16px;
+    }
+}
+
+/* Centrare la scritta "Scarica CV" */
+.attestati a {
+    display: block;
+    margin-top: 20px;
+    text-align: center;
+    font-size: 18px;
+    color: #003366;
+    text-decoration: none;
+}
+
+.attestati a:hover {
+    color: #ff6600;
+}
+
